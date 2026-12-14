@@ -1,0 +1,30 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# secrets and local config: never commit
+.env
+.env.*
+!.env.example
+*.local
+.firebase/
+.firebaserc
+do_not_use/
+secrets/
+*.secret
+*.pem
+*.key
+.wrangler/
+.dev.vars
+
+# participant data: never commit
+docs/
+recordings/
+*.wav
+*.flac
+*.mp3
+analysis/

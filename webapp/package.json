@@ -1,0 +1,19 @@
+{
+  "name": "bleep-recorder",
+  "version": "1.0.0",
+  "description": "BLEEP — browser-based profanity speech recording instrument for Prolific data collection",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "deploy": "npm run build && firebase deploy --only hosting:bleep"
+  },
+  "devDependencies": {
+    "firebase-tools": "^15.19.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11",
+    "wrangler": "^4.95.0"
+  }
+}

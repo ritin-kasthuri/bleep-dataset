@@ -1,0 +1,8 @@
+name = "bleep-upload-worker"
+main = "src/index.js"
+compatibility_date = "2025-10-13"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+R2_BUCKET_NAME = "<your-r2-bucket>"
+ALLOWED_ORIGIN = "https://<your-study-domain>"
